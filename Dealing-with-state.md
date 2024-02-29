@@ -23,9 +23,10 @@ It can either:
     in the hierarchy above the common parent component.
 
 ## Inverse data flow
+
 To allow user input to change the state you need to support a two way data flow -
 Components deep in the hierarchy need to update the state upwards. 
---
+
 The state is owned by the common parent component so the let the components
 down from it update the state you have to pass as props the functions that set the state
 
