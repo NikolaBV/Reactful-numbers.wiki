@@ -39,5 +39,4 @@ This project is licensed under the MIT License.
 
 - [Mock up of the app](mock-up)
 - [Component hierarchy](component-hierarchy)
-- [Minimum but complete representation of UI state](minimal-but-complete-ui-state)
-- [Storage of state](storage-of-state)
+- [Dealing with state](dealing-with-state)
