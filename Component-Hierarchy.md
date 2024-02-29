@@ -22,5 +22,4 @@ Breaking the page down into individual components is how applications in React a
 ## What's next?
 Now that the components are identified and arranged into a hierarchy we can move to creating a static version of the page. 
 
-
-
+- [Dealing with state](dealing-with-state)
