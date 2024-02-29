@@ -37,6 +37,6 @@ This project is licensed under the MIT License.
 
 ### Explore Further
 
-- [Mock up of the app](mock-up)
+- [Mock up of the app](mock-up-of-the-page)
 - [Component hierarchy](component-hierarchy)
 - [Dealing with state](dealing-with-state)
