@@ -40,3 +40,4 @@ This project is licensed under the MIT License.
 - [Mock up of the app](mock-up-of-the-page)
 - [Component hierarchy](component-hierarchy)
 - [Dealing with state](dealing-with-state)
+- [More in depth with state management](more-in-depth-with-state-management)
